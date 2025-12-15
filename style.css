@@ -1,0 +1,89 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: white;
+    width: 90%;
+    max-width: 400px;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+    color: #1a73e8;
+}
+
+.image-box {
+    margin: 20px 0;
+    border: 2px dashed #ddd;
+    border-radius: 10px;
+    padding: 10px;
+    min-height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#image-display {
+    max-width: 100%;
+    max-height: 300px;
+    border-radius: 5px;
+}
+
+/* Hide the actual file input, style the label instead */
+input[type="file"] {
+    display: none;
+}
+
+.upload-btn {
+    background-color: #1a73e8;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    display: inline-block;
+    transition: background 0.2s;
+}
+
+.upload-btn:hover {
+    background-color: #1557b0;
+}
+
+/* Disable interaction while loading */
+.upload-btn.disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+#status {
+    color: #666;
+    margin-top: 10px;
+    font-size: 0.9em;
+}
+
+/* Predictions Styling */
+.prediction-item {
+    background: #f8f9fa;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    font-weight: 500;
+}
+
+.probability {
+    color: #1a73e8;
+    font-weight: bold;
+}

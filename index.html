@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SmartVision AI</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Load TensorFlow.js. This is required to run the model. -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/mobilenet@latest"></script>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>SmartVision 👁️</h1>
+        <p>AI Image Classifier</p>
+      </header>
+
+      <main>
+        <!-- 1. The Output Area -->
+        <div class="image-box">
+          <img
+            id="image-display"
+            src="https://via.placeholder.com/300?text=Upload+Image"
+            alt="Preview"
+          />
+        </div>
+
+        <!-- 2. The Input Area -->
+        <div class="controls">
+          <input type="file" id="image-upload" accept="image/*" />
+          <label for="image-upload" class="upload-btn">Upload Image</label>
+          <!-- This status text tells us if the AI is ready -->
+          <p id="status">Loading AI Model...</p>
+        </div>
+
+        <!-- 3. The Predictions -->
+        <div id="predictions" class="predictions">
+          <!-- Results go here -->
+        </div>
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
